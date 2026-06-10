@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f7f8f9;
+}
+
+#root {
+  display: flex;
+  justify-content: center;
+}
+
+.mobile-container {
+  width: 375px;
+  min-height: 812px;
+  background: white;
+  border: 2px solid red;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.create-btn {
+  width: 100%;
+  height: 46px;
+  background: #6c25ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  margin-top: 15px;
+}
+
+.login-btn {
+  width: 100%;
+  height: 46px;
+  background: #cebafb;
+  border: none;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+.mobile-container {
+  width: 375px;
+  min-height: 812px;
+  background: white;
+  padding: 20px;
+  margin-top: 20px;
+  border: 1px solid #ddd;
+}
+
+.title {
+  margin-bottom: 20px;
+}
+
+.profile-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.profile-img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+}
+
+.description {
+  margin-top: 20px;
+  color: #555;
+  line-height: 1.5;
+}
+.mobile-container {
+  width: 375px;
+  height: 812px;
+  background: #f7f8f9;
+  border: 1px solid #ddd;
+}
+
+.header {
+  background: white;
+  padding: 25px 20px;
+}
+
+.profile-card {
+  background: #f7f8f9;
+  padding: 20px;
+}
+
+.profile-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.profile-img {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+}
+
+.description {
+  margin-top: 20px;
+  color: #555;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.agency-section {
+  margin-top: 15px;
+}
+
+.radio-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-right: 20px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.radio-option input {
+  width: auto;
+  margin: 0;
+}
+.agency-section {
+  margin-top: 15px;
+}
+
+.radio-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-right: 20px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.radio-option input {
+  width: auto;
+  margin: 0;
+}
